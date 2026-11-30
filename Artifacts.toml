@@ -1,160 +1,160 @@
 [[LV2Host]]
 arch = "aarch64"
-git-tree-sha1 = "7550692849a7e5b078c833324f7b18bf30f19ddc"
+git-tree-sha1 = "9969c9bdcf57a129cb611ab181566e602108d850"
 os = "macos"
 
     [[LV2Host.download]]
-    sha256 = "43647dea901dd90483ccafd711237905ea51862902fb40862ccd9629dd2eb93c"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "da085e1bf01ec8df542f9e01f6f5101da18fff8eda18e5a2672e227dbba770da"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.aarch64-apple-darwin.tar.gz"
 [[LV2Host]]
 arch = "aarch64"
-git-tree-sha1 = "5b3fc2783b2b855e674c293c8b67184476224d8b"
+git-tree-sha1 = "437a11d8102947ffb1f46dd81b2fa7b4e1cedab9"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "69d4238b5749219fed3ec230188c469dabba7986ba9dbb23f8179910a390565d"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "f614da521e495aff0df05ce098c6e691cda1973a0e668a00f9d9b57a2550628a"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.aarch64-linux-gnu.tar.gz"
 [[LV2Host]]
 arch = "aarch64"
-git-tree-sha1 = "15b12a75633443d46ce6ae3dcbddafebe368bd54"
+git-tree-sha1 = "c21dd73e9604990f390d4e5ce9774ed24a4a1cac"
 libc = "musl"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "521dcfd75ff980a287045bbc476a5d93dc93e122647b3126d33a5b5e52d08bd4"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.aarch64-linux-musl.tar.gz"
+    sha256 = "acd859ca3f52b592cecd74d86add069302f183ae752dc23909505f123275d259"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.aarch64-linux-musl.tar.gz"
 [[LV2Host]]
 arch = "aarch64"
-git-tree-sha1 = "d0aed0a8a07842a591800604ed38a21771c82529"
+git-tree-sha1 = "e0f6094f85fd8712a4fb4e3019e6c1335e7f155f"
 os = "freebsd"
 
     [[LV2Host.download]]
-    sha256 = "623dedffd4ce002f1665759a391bb6e758aa75f68907071ba5a13abd1fa2e1a4"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "3a89b1c62dcec92874b1a2077b19d09446514aae9cb924bfb09877fd5622d03f"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.aarch64-unknown-freebsd.tar.gz"
 [[LV2Host]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b945f97f5bca626b0ac939573a3c49f018364bf6"
+git-tree-sha1 = "7d8707e99c1c1df3eee8f99792d4efbf03e97032"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "e5fc8ce0d124f04893dbb3230ff8be18532997117ee4b0a0c546a9b9ac6e35bd"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "211f093ecc021281c4831e5e73d128679512ef6c1a03d83553792d150335ef49"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.armv6l-linux-gnueabihf.tar.gz"
 [[LV2Host]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "2728a75ac4fa8eac5e6cba7584650fd64d29cd4f"
+git-tree-sha1 = "8ddddb73ef20e1676a2263d179656efd99197a1b"
 libc = "musl"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "14fa3b9b78295077981204c80edf408dd731817ea61b2a811090d0bc49399698"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "dadfaaea9a1feb401959f0dd2e75c843eb497007921c21945c760e1a5499e8d9"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.armv6l-linux-musleabihf.tar.gz"
 [[LV2Host]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "0cfc8b3a705659b993926c60c8d80da227823040"
+git-tree-sha1 = "e5290be3bf533cbdf849586e4bcb5df9a95b0775"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "7a3540650fa1fc82108749c800952938e4e1735d40ff54de5a28514367a51fec"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "adad318cea2889f6c56f7ae8dce6e178ec5228003f9de14397c8612427a3618a"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.armv7l-linux-gnueabihf.tar.gz"
 [[LV2Host]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "190d7ffcb2e201a683b32f7a1d87479dd5bd202d"
+git-tree-sha1 = "66a50ab65f68e30ffc9d96cd01e30829bbed6b90"
 libc = "musl"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "73a80fc7a3a79f10082fb8003c87c4e8d01820c4338062bad52ba959ce825890"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "87f66dcf04cccb2ba4fad9dbb531f2c7f06d611458afecddf0d749eed3ea938b"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.armv7l-linux-musleabihf.tar.gz"
 [[LV2Host]]
 arch = "i686"
-git-tree-sha1 = "aa44fe33da0d6332933f8dac4454992f219e57f7"
+git-tree-sha1 = "693c7d419eaa888a4e77c491fe189df786f51dd7"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "4fc8e6632d3ce1d4abc02f22365456bed2f80fc9b78cc93072790ce53dc527d5"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.i686-linux-gnu.tar.gz"
+    sha256 = "5bc404590111e671e3b2b2263d90d34d0e4605fe670b6dccf195d625e0ed0722"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.i686-linux-gnu.tar.gz"
 [[LV2Host]]
 arch = "i686"
-git-tree-sha1 = "b1b7cd7ca99ccc26273d9736965fe94ca3670d5f"
+git-tree-sha1 = "e093207195d5776f15d06748a1a6ad25fe48998e"
 libc = "musl"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "319231cd5ad38bb1654c70e5e4a5b686f457bb4e0aa1eec8d732619d5fa0572a"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.i686-linux-musl.tar.gz"
+    sha256 = "520f2fc02a7f45620d4bdf03db7bba96b72e4549f99734022a1e341ca0afea2f"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.i686-linux-musl.tar.gz"
 [[LV2Host]]
 arch = "i686"
-git-tree-sha1 = "2df50b77b2ed7e9c37d09f2347149e48f6872364"
+git-tree-sha1 = "cf0408bb6f306745bbe30a62ac188649a907334e"
 os = "windows"
 
     [[LV2Host.download]]
-    sha256 = "342e9c0c548789624f2588c4da8c7a0e7ef11f759756008fa807656691bef7fb"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.i686-w64-mingw32.tar.gz"
+    sha256 = "b8162ffc42dfcc11781b046307a69262d912fb0b5055e9538659b7eea4d684ad"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.i686-w64-mingw32.tar.gz"
 [[LV2Host]]
 arch = "powerpc64le"
-git-tree-sha1 = "a31c062899defb13b1e2e711f240673c6169102e"
+git-tree-sha1 = "dbc2e7d28c4eec2d93e86009b2799b943bbe8a93"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "11186ff1910abe8bf365ce4d4be1bf97aa13e6c568e8decc6deb52942f4d1fbe"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "6b74c631c9c8254c18a21c962fa0e89724d73712f8de1695252646863c554b9c"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.powerpc64le-linux-gnu.tar.gz"
 [[LV2Host]]
 arch = "riscv64"
-git-tree-sha1 = "2bc356aa9c1f77937b6aec43d7310e71bd0b24ac"
+git-tree-sha1 = "245f635ce2537043c5853ee86c973a5f5f3f5661"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "bca51db18f16e027e912b5afddf06716f13a853b08b6d6cb3890cb121fee5206"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "4a3dc5569bb0a05477e8e4650dac60ca3c7e04cb304ab2b63dbcdb7ecfe2195a"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.riscv64-linux-gnu.tar.gz"
 [[LV2Host]]
 arch = "x86_64"
-git-tree-sha1 = "03fd54732724c0c7c25f09925b95f5c89491f879"
+git-tree-sha1 = "c7d35c5611b1b776846dfb82a611bd775edbfd22"
 os = "macos"
 
     [[LV2Host.download]]
-    sha256 = "15f5d26cad90918578d36aaeab3b991538e522306fc8e8f6367b7384b328365c"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "02f8b4a4cb574eeea288add16be693a729e34b7bdc3b55d0231e8a8980bbb580"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.x86_64-apple-darwin.tar.gz"
 [[LV2Host]]
 arch = "x86_64"
-git-tree-sha1 = "d54568da4f018e5cd6ca2656b416be6f7596d61f"
+git-tree-sha1 = "9da0b7a8d4d0b3438b31f6e436e135ec7e99a02e"
 libc = "glibc"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "ec2d4873a35a8880b844a3e9be1a065b4d70462471cf5b68ea08cfc9ab30bcd3"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "97c53e312f1745a3fbbd6a9e31b846ceb7a8433ce5576cf10523b7ba916c8745"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.x86_64-linux-gnu.tar.gz"
 [[LV2Host]]
 arch = "x86_64"
-git-tree-sha1 = "317a5de3ece94b2c112e10449ddb286049c69349"
+git-tree-sha1 = "68ab7511180ae7506a38f6227e28a17afbd9eba2"
 libc = "musl"
 os = "linux"
 
     [[LV2Host.download]]
-    sha256 = "3e19951e8f99bfa432d32be2a93b731fcb3ff27a7accdc3c23bfd62a69ddbdb2"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.x86_64-linux-musl.tar.gz"
+    sha256 = "8349ef08ab3a9848c146f5a83c93d1b57115e214d0e47053b5de52d4ca223521"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.x86_64-linux-musl.tar.gz"
 [[LV2Host]]
 arch = "x86_64"
-git-tree-sha1 = "a599a9f51b9cb139101b340cea15560c8fad6202"
+git-tree-sha1 = "b1503e196621d7c29ec23dfde579e4d16ce0db7a"
 os = "freebsd"
 
     [[LV2Host.download]]
-    sha256 = "991405f45c33e35628d2704e10c1d7ba7771489ae56b4b4f7bcc238517ccb0ee"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "8e74de3a8c303f6cbd526a3962dec86e9b7c25c5a85c909778f6b52f5558b5aa"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.x86_64-unknown-freebsd.tar.gz"
 [[LV2Host]]
 arch = "x86_64"
-git-tree-sha1 = "c8e4fe39435d587af249806eed3db6defce9d3a4"
+git-tree-sha1 = "73fad2443fca916688591da8d479a52b025c8315"
 os = "windows"
 
     [[LV2Host.download]]
-    sha256 = "3d5310d1628297cc9b6dc3a52a0f10e05a2e699962560658a5f09694442da6c7"
-    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.3.0+2/LV2Host.v1.3.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "67292555cdc07927c8b43f1b6ee9cf591f8eee8a288e70417cd093b771610f5e"
+    url = "https://github.com/JuliaBinaryWrappers/LV2Host_jll.jl/releases/download/LV2Host-v1.8.2+0/LV2Host.v1.8.2.x86_64-w64-mingw32.tar.gz"
